@@ -1,25 +1,6 @@
 @import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;600;700&display=swap");
 @import "tailwindcss";
 
-.gc-toolbar {display:none !important;}
-.my-viewer { filter: invert(1) hue-rotate(180deg); }
-.gc-viewer-host .gcv-menu {
-  display: none;
-  border-radius: 40px;
-}
-.gc-viewer-host .gcv-header-container {
-  display: none;
-  border-radius: 40px;
-}
-.gc-viewer-host,
-.gc-viewer-host .gcv-viewer-container,
-.gc-viewer-host .viewer-container {
-  background: transparent !important;
-}
-.gc-viewer {
-  background-color: #e19688 !important;
-}
-
 
 
 :root {
