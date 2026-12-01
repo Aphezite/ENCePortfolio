@@ -4,6 +4,6 @@ import tailwindcss from "@tailwindcss/vite";
 
 export default defineConfig({
   plugins: [react(), tailwindcss()],
-  base: '/ENCePortfolio',
+  base: '/ENCePortfolio/',
   // https://aphezite.github.io/ENCePortfolio/
 });
