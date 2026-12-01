@@ -1,0 +1,94 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My ePortfolio</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0;}
+    nav {background: #333; padding:10px;}
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+      padding: 8px 12px;
+      display: inline-block;
+    }
+    nav a:hover {background: #555;}
+    .content {padding: 20px;}
+    p {
+      font-size: 16px;
+    }
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="project1.html">Project 1</a>
+    <a href="project2.html">Project 2</a>
+    <a href="project3.html">Project 3</a>
+  </nav>
+
+  <div class="content">
+    <h1>Project 1</h1>
+    <br>
+    <p>I will walk you through how the documents achieve the following outcomes:</p>
+    <p>Multiple Literacies & Goal Setting. Students will be able to demonstrate how they marshal/leverage their multiple literacies (e.g. speaking, listening, reading, multilingual writing, translating, multimodality, etc.) to support their writing processes.</p>
+    <p>Decision Making & Production. Students will be able to produce writing that demonstrates their ability to navigate choices and constraints when writing for specific audiences, genres, and purposes.</p>
+    <p>Variation across Contexts. Students will be able to identify, analyze, and reflect on variation in rhetorical and linguistic patterns, including their own, from a range of contexts (e.g cultural, digital, workplace, and/or academic). </p>
+    <p>Writing Processes & Adaptation. Students will be able to describe and reflect on writing processes in order to flexibly adapt them to support their goals.</p>
+    <p>Revision. Students will be able negotiate differences in and act with intention on feedback from readers when drafting, revising, and editing their writing.</p>
+    <br>
+    <iframe src="Project1.pdf" width="100%" height="600px"></iframe>
+    <p>GOAL. This was my initial observation of the Engineering building 2's atrium. I choose this space because of the unique design and how the strong rhetoric. I was able to achieve my goal of recognizing the rhetoric in the space and put it into my writing by referencing Doug Downs and physically observing the space.</p>
+    <br>
+    <iframe src="DataCollectionLog.pdf" width="100%" height="600px"></iframe>
+    <p>VARIATION. This was my data collection log which I used to pick my claims. I thought choosing my claims would be difficult but turned out to be quite easy by referencing my initial obersvations. The claims helped me analyze different rhetoric in the space I initially oberserved but didn't give much thought to.</p>
+    <br>
+    <h1>MP1 Goals: </h1>
+    <p>I'm excited to learn how to express my ideas and learn how to spot rhetoric in real spaces.</p>
+    <br>
+    <h1>Initial drafting MP1: </h1>
+    <img src="DraftingClassMeeting5MP1.jpg" alt="Class meeting 5 draft assignment" width="300px" height="auto">
+    <p>GOAL. This first draft allowed me to zone in on what my writing should focus on and begin brainstorming how I would describe the different rhetorics in the space.</p>
+    <p>A3. I went into my first draft with the intention to begin expressing my first claim. I chose my first claim in class and later drafted my first claim in one sitting. My goals led me like a path to understanding what parts of my draft are most important to focus on.</p>
+    <br>
+    <h1>More drafting of MP1: Citing Sources </h1>
+    <iframe src="MP1CitingSources.pdf" width="100%" height="600px"></iframe>
+    <p>GOAL. This is my second draft in which I used evidence to back my claim. This allowed me to continue understanding how to describe rhetoric and tie it to a citation.</p>
+    <p>A3. My second draft led me to make revisions on how I incorporated evidence to better support my claim. I stayed with my claim as it discusses the rhetoric that stood out the most to me when I made my observations of my chosen space the most.</p>
+    <br>
+    <h1>First Peer Review Draft MP1</h1>
+    <iframe src="MP1PeerReviewDraft.pdf" width="100%" height="600px"></iframe>
+    <p>VARIATION. This was my first peer review draft in which other peers were able to analyze my writing and provide me with pointers on how to improve. I learned that the description of a space is a key detail when it comes to describing its rhetoric. I thought implementing this might be a challenge before realizing I had been doing this in my previous writing assignments for this project all along.</p>
+    <p>A3. My first peer reviewed draft made me realize that without a detailed description of my chosen space, my claims made little sense. This is what made me revise and rewrite my intro paragraph to ensure the rest of my paper made sense.</p>
+    <br>
+    <h1>Initial feedback and revision plan for MP1</h1>
+    <img src="MP1Feedback.jpg" alt="Class meeting 6 feedback" width="300px" height="auto">
+    <br>
+    <h1>Drafting second claim for MP1</h1>
+    <iframe src="MP1SecondClaimDraft2.pdf" width="100%" height="600px"></iframe>
+    <p>PRODUCTION. This is my second draft with my second claim. This allowed me to continue my goal of expressing and obersvering rhetoric by tying 2 observations of rhetoric together by creating a continuous paper.</p>
+    <p>A3. My second draft is where I first wrote my second claim. This is where I had to decide how to connect it to my first claim in a way that flowed.</p>
+    <br>
+    <h1>Peer Review Draft 2</h1>
+    <iframe src="MP1PeerReviewDraft.pdf" width="100%" height="600px"></iframe>
+    <p>PRODUCTION. My second peer reviewed draft allowed others to provide me with feedback on creating a smooth transition between different interpretations of rhetoric. What I realized is my flow didn't make sense when jumping between claim 1 and 2. I feared I may have to rewrite the paper, but I realized simply moving my second claim before my first made the paper make sense again in the way I imagined it to.</p>
+    <p>A3. This draft made me realize how my second claim didn't make sense; discussing why the space made me feel isolated before explaining the initial rhetoric of the space did not flow well for my paper, leading me to restructure and place my second claim before my first.</p>
+    <h1>Draft 2 Technologies</h1>
+    <iframe src="MP1DraftTechnologies.pdf" width="100%" height="600px"></iframe>
+    <br>
+    <h1>MP1 Trace</h1>
+    <p>I learned how to better recognize rhetoric in the world by learning about different rhetorical appeals and then translating that into my writing by understanding rhetoric in my choosen space. Reflecting on feedback while revising in my dorm allowed me to question my thinking to better understand my observations.</p>
+    <img src="MP1Tracing.jpg" alt="MP1 Tracing" width="300px" height="auto">
+    <img src="MP1QuestionsThingFromClass8.jpg" alt="MP1 Metacognition questions" width="300px" height="auto">
+    <h1>Full graded draft of MP1 with reflective comments</h1>
+    <p>https://docs.google.com/document/d/1TV4mIYTnP46iXL6mhZiu0FkwMp_tTLyr6WJnq4XMMG8/edit?usp=sharing</p>    
+    <p>My comments in my draft discuss the various revisions I made where I resturctured and rewrote my intro paragraph, reagarding how I structed and ensured my claims flowed smoothly</p>
+    <p>Acting with intention is important because it forces you to question the things you do allowing you to recognize not only the harmful things you do, but also the things you should do to benefit yourself and the people around you. This is what allowed me to question why I felt a certain way in the Engineering 2's atrium and finish this project.</p>
+    <p>I acted with intention by taking the time to understand the different kinds of rhetoric before then attempting to understand how different aspects in my chosen space contributed to its general rhetoric.</p>
+    <h1>Feedback Reflection</h1>
+    <p>The feedback I recieved made me feel a little silly. The issues in my paper were so obvious the second someone pointed them out. Despite that, I wasn't able to recognize them when writing or revising on my own. My paper not first giving a description of the space made the most sense to me, it makes sense one would have difficulty understanding the vibe a supposedly has without understanding what the space looks like. This is what led me to rethink then rewrite my first paragraph to include a detailed description of my space. My second major revision of restructering my paper after realizing my second claim didn't make sense following my first claim had me stressing. I thought I might have to rewrite my entire paper before realizing moving my second claim paragraphs before my first claim paragraphs made my paper flow again.</p>
+  </div>
+</body>
+</html>

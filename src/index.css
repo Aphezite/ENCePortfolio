@@ -1,0 +1,183 @@
+@import url("https://fonts.googleapis.com/css2?family=Ubuntu:wght@400;500;600;700&display=swap");
+@import "tailwindcss";
+
+.gc-toolbar {display:none !important;}
+.my-viewer { filter: invert(1) hue-rotate(180deg); }
+.gc-viewer-host .gcv-menu {
+  display: none;
+  border-radius: 40px;
+}
+.gc-viewer-host .gcv-header-container {
+  display: none;
+  border-radius: 40px;
+}
+.gc-viewer-host,
+.gc-viewer-host .gcv-viewer-container,
+.gc-viewer-host .viewer-container {
+  background: transparent !important;
+}
+.gc-viewer {
+  background-color: #e19688 !important;
+}
+
+
+
+:root {
+  font-family: "Ubuntu", sans-serif;
+  background:
+    linear-gradient(to top, #e4b0d4, #fed3dd, #eeaaab),
+    #e4b0d4;
+  background-repeat: no-repeat;
+  background-size: cover;
+}
+
+h1 {
+  color: #3e121b;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 80px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+h2 {
+  color: #671e2f;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 30px;
+  font-weight: 500;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+p {
+  color: #3e121b;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 23px;
+   font-weight: 450;
+}
+
+p2 {
+  color: #671e2f;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 18px;
+   font-weight: 450;
+}
+
+.navtab {
+  color: #f1a091;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+.navtab[data-hovered="true"] {
+  color: #ffb8ac;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+.navtab[data-selected="true"] {
+  color: #671e2f;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 26px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+.img-wrapper {
+  background: #e19688;
+  overflow: hidden;
+}
+
+
+.blur-fade {
+  position:fixed;
+  top:0;
+  left:0;
+  right:0;
+  height:150px;
+  pointer-events:none;
+  z-index:40;
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter:blur(16px);
+  background: linear-gradient(to bottom, rgba(44, 25, 29, 0.7), transparent);
+  -webkit-mask-image: linear-gradient(to bottom, black 30%, transparent);
+  mask-image: linear-gradient(to bottom, black 40%, transparent 110%);
+}
+
+.wavy-menu {
+  fill: #f19f9100;
+  fill-opacity: 0;
+  stroke: #f1a091;
+  stroke-width: 3;
+}
+
+.wavy-menu2 {
+  fill: #f19f9100;
+  fill-opacity: 0;
+  stroke: #6b2737;
+  stroke-width: 3;
+}
+
+
+
+.bubble-text {
+  color: #6b2737;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+.bubble-text[data-hovered="true"] {
+  color: #bf6177;
+  font-family: "Ubuntu", sans-serif;
+  font-size: 28px;
+  font-weight: 700;
+  text-align: center;
+  text-shadow: 0 2px 2px rgba(87, 10, 23, 0.35);
+}
+
+.bubble {
+  background: radial-gradient(circle at 10% 25%, #fcbecb, #f9b2c4, #d49bc6);
+}
+
+.bubble-long {
+  background: radial-gradient(circle at 35% 5%, #fcbecb, #f9b2c4, #d49bc6);
+}
+
+@theme {
+  --animate-float-x: float-x 2s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  --animate-float-y: float-y 1s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+  --animate-squish: squish 0.5s cubic-bezier(0.45, 0.05, 0.55, 0.95) infinite alternate;
+
+  @keyframes float-x {
+    from {transform:translateX(-10px);}
+    to {transform:translateX(10px);}
+  }
+  @keyframes float-y {
+    from {transform: translateY(-7px);}
+    to {transform: translateY(7px);}
+  }
+  @keyframes squish {
+    from {transform: scale(1,1) rotate(-4deg);}
+    to {transform: scale(1.04,0.96) rotate(4deg);}
+  }
+
+}

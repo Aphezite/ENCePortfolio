@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>My ePortfolio</title>
+  <style>
+    body {font-family: Arial, sans-serif; margin: 0;}
+    nav {background: #333; padding:10px;}
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-right: 15px;
+      padding: 8px 12px;
+      display: inline-block;
+    }
+    nav a:hover {background: #555;}
+    .content {padding: 20px;}
+  </style>
+</head>
+<body>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="project1.html">Project 1</a>
+    <a href="project2.html">Project 2</a>
+    <a href="project3.html">Project 3</a>
+  </nav>
+
+  <div class="content">
+    <h1>My ePortfolio</h1>
+    <p>A. I wish to get into cybersecurity and make friends</p>
+    <p>B. For sharing ideas and writing reports</p>
+    <p>C. Learn how to write more professionally</p>
+    <p>D. I think it will be a very fluid course that will teach a wide variety of ways to properly share your ideas</p>
+  </div>
+</body>
+</html>
