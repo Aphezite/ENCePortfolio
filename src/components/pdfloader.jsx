@@ -1,41 +1,57 @@
 
 
-import {useEffect,useId,useRef} from "react";
-import { DsPdfViewer } from '@mescius/dspdfviewer';
+import { useState, useRef, useEffect } from "react";
+import { Document, Page, pdfjs } from "react-pdf";
+import "react-pdf/dist/Page/AnnotationLayer.css";
+import "react-pdf/dist/Page/TextLayer.css";
 
-function PDFLoader({fileName, className=""}) {
+pdfjs.GlobalWorkerOptions.workerSrc = new URL(
+  "pdfjs-dist/build/pdf.worker.min.mjs",
+  import.meta.url
+).toString();
 
-    const containerRef = useRef(null);
-    useEffect(() => {
-        if (!containerRef.current) {
-            console.error('Viewer container element not found');
-            return;
-        }
-        let viewer = null;
+function PDFLoader({ fileName, className = "" }) {
+  const containerRef = useRef(null);
+  const [width, setWidth] = useState(600);
+  const [numPages, setNumPages] = useState(null);
 
-        try {
-            viewer = new DsPdfViewer(containerRef.current, {
-                workerSrc: '/dspdfviewer.worker.js',
-                restoreViewStateOnLoad: false,
-            });
-            viewer.toolbarLayout.viewer.default = [];
-            //viewer.addDefaultPanels();
-            viewer.open(`./docs/${fileName}`).catch(err => console.error('Open failed:', err));
-        } catch (error) {
-            console.error('Failed to initialize DsPdfdViewer: ', error);
-        }
+  // Make pages fill the container width
+  useEffect(() => {
+    if (!containerRef.current) return;
+    const observer = new ResizeObserver(([entry]) => {
+      setWidth(entry.contentRect.width);
+    });
+    observer.observe(containerRef.current);
+    return () => observer.disconnect();
+  }, []);
 
-        return () => {
-            if (viewer) {
-                viewer.dispose();
-            }
-        };
-
-    }, [fileName]);
-
-    return <div id="viewer" ref={containerRef} className={`relative ${className}`} style={{ width:'100%', height: '100%', background: "transparent", overflow: "hidden"}}></div>;
-
-
+  return (
+    <div
+      ref={containerRef}
+      className={`relative ${className}`}
+      style={{
+        width: "100%",
+        height: "100%",
+        background: "transparent",
+        overflow: "auto",
+      }}
+    >
+      <Document
+        file={`./docs/${fileName}`}
+        onLoadSuccess={({ numPages }) => setNumPages(numPages)}
+        onLoadError={(err) => console.error("Open failed:", err)}
+      >
+        {Array.from({ length: numPages || 0 }, (_, i) => (
+          <Page
+            key={i + 1}
+            pageNumber={i + 1}
+            width={width}
+            renderAnnotationLayer={false}
+          />
+        ))}
+      </Document>
+    </div>
+  );
 }
 
 export default PDFLoader;
